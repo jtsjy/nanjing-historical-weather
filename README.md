@@ -10,3 +10,5 @@
 下载仓库到本地，用浏览器打开 `njhw.html`，无需联网。月图有温度 K 线和向下伸的逐日降水蓝柱；年图包含日最高／日最低及 31 天局部拟合。
 
 空白不等于 0。逐小时降水是格点估计，而非雨量计实测；近期 IFS 不用于 ERA5 年度拟合。详细口径及来源以 DATA.md 为准。
+
+Online version: [Nanjing Historical Weather](https://jtsjy.github.io/njhw/). The website and chart assets are in `site/`.
